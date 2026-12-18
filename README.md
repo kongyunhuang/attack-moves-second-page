@@ -6,7 +6,7 @@ This repository serves the interactive page of [The attack moves second](https:/
 
 The method, the code and every step to rebuild the page, including the files in `data/`, are in the main repository. The main repository leaves `data/` out because the competition asks for code without data; this repository carries it so the page can run online.
 
-The page needs an internet connection. It loads three.js and its post-processing from cdn.jsdelivr.net and its typefaces from Google Fonts. It works on desktop and on phones.
+three.js ships in `vendor/`. The page loads its 3D post-processing from cdn.jsdelivr.net and its typefaces from Google Fonts, so it looks best with an internet connection. It works on desktop and on phones.
 
 ## Data
 
